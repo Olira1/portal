@@ -17,12 +17,20 @@ export const Home = () => {
           <p className="text-xl text-gray-300 max-w-2xl mx-auto mb-8">
             A comprehensive learning platform for aspiring developers. Master HTML, CSS, JavaScript, and build amazing projects.
           </p>
-          <Link
-            to="/login"
-            className="inline-block px-8 py-4 bg-blue-600 text-white text-lg font-medium rounded-lg hover:bg-blue-700 transition-colors shadow-lg"
-          >
-            Get Started
-          </Link>
+          <div className="flex justify-center space-x-4">
+            <Link
+              to="/admin"
+              className="inline-block px-8 py-4 bg-blue-600 text-white text-lg font-medium rounded-lg hover:bg-blue-700 transition-colors shadow-lg"
+            >
+              Admin Dashboard
+            </Link>
+            <Link
+              to="/student"
+              className="inline-block px-8 py-4 bg-green-600 text-white text-lg font-medium rounded-lg hover:bg-green-700 transition-colors shadow-lg"
+            >
+              Student Dashboard
+            </Link>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8 mt-20">
